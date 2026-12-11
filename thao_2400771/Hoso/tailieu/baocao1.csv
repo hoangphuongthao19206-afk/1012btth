@@ -1,0 +1,8 @@
+Ten hang,Ma hang,Tien thue,Thanh Tien
+Balo laptop,MH06,40000,440000
+Vi da,MH07,25000,275000
+Tat chan,MH08,5000,55000
+Ao khoac,MH09,60000,660000
+EOF
+
+cat baocao.csv baocao1.csv > baocao2.csv
